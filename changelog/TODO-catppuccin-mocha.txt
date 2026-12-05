@@ -1,0 +1,3 @@
+```release-note:improvement
+ui: Add a Catppuccin Mocha color flavor to the UI sidebar theme.
+```

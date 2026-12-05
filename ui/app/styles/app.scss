@@ -24,13 +24,15 @@
 @include font-face('text-security-square');
 
 :root {
+  /* Catppuccin Mocha flavor (https://catppuccin.com/palette/) */
+
   /* Sidebar Foreground Colors */
-  --token-side-nav-color-foreground-primary: #ffffff; /* Primary text color */
-  --token-side-nav-color-foreground-strong: #e0f0eb; /* Strong foreground (e.g., active items) */
-  --token-side-nav-color-foreground-faint: #9db7af; /* Faint foreground (e.g., secondary text) */
+  --token-side-nav-color-foreground-primary: #cdd6f4; /* Primary text color — Mocha Text */
+  --token-side-nav-color-foreground-strong: #b4befe; /* Strong foreground (e.g., active items) — Mocha Lavender */
+  --token-side-nav-color-foreground-faint: #a6adc8; /* Faint foreground (e.g., secondary text) — Mocha Subtext 0 */
 
   /* Sidebar Background and Interactive Colors */
-  --token-side-nav-color-surface-primary: #336d5c; /* Sidebar primary background */
-  --token-side-nav-color-surface-interactive-hover: #4f8c77; /* Hover state */
-  --token-side-nav-color-surface-interactive-active: #275547; /* Active state */
+  --token-side-nav-color-surface-primary: #1e1e2e; /* Sidebar primary background — Mocha Base */
+  --token-side-nav-color-surface-interactive-hover: #45475a; /* Hover state — Mocha Surface 1 */
+  --token-side-nav-color-surface-interactive-active: #313244; /* Active state — Mocha Surface 0 */
 }
