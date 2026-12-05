@@ -15,6 +15,7 @@ import {
   settled,
   findAll,
 } from '@ember/test-helpers';
+import { selectChoose } from 'ember-power-select/test-support';
 import { setupMirage } from 'ember-cli-mirage/test-support';
 import ENV from 'vault/config/environment';
 import { validationHandler } from '../../mirage/handlers/mfa-login';
@@ -39,7 +40,7 @@ module('Acceptance | mfa-login', function (hooks) {
 
   const login = async (user) => {
     await visit('/vault/auth');
-    await fillIn('[data-test-select="auth-method"]', 'userpass');
+    await selectChoose('[data-test-select="auth-method"]', 'userpass');
     await fillIn('[data-test-username]', user);
     await fillIn('[data-test-password]', 'test');
     await click('[data-test-auth-submit]');

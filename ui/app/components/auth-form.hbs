@@ -57,16 +57,23 @@
         </span>
       </div>
       {{#if (or (not this.hasMethodsWithPath) (not this.selectedAuthIsPath))}}
-        <Select
-          @label="Method"
-          @name="auth-method"
-          @options={{this.authMethods}}
-          @valueAttribute="type"
-          @labelAttribute="typeDisplay"
-          @isFullwidth={{true}}
-          @selectedValue={{this.selectedAuth}}
-          @onChange={{action (mut this.selectedAuth)}}
-        />
+        <div class="field" data-test-select="auth-method">
+          <label for="auth-method" class="is-label">
+            Method
+          </label>
+          <div class="control is-expanded">
+            <PowerSelect
+              @options={{this.authMethods}}
+              @selected={{this.selectedAuthMethod}}
+              @searchEnabled={{false}}
+              @verticalPosition="below"
+              @onChange={{action "selectAuthMethod"}}
+              as |method|
+            >
+              {{method.typeDisplay}}
+            </PowerSelect>
+          </div>
+        </div>
       {{/if}}
       {{#if (or (eq this.selectedAuthBackend.type "jwt") (eq this.selectedAuthBackend.type "oidc"))}}
         <AuthJwt

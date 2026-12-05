@@ -11,6 +11,11 @@
   overflow: hidden;
 }
 
+/* Align method tabs with the padded form content below them */
+.auth-form .tabs {
+  padding-left: $size-5;
+}
+
 .auth-form .vault-loader {
   position: absolute;
   top: -1px;

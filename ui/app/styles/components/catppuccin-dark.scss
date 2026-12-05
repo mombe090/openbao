@@ -57,6 +57,18 @@ table th {
   }
 }
 
+/* Auth method picker trigger */
+.auth-form .ember-power-select-trigger {
+  background-color: var(--token-color-page-faint);
+  border: 1px solid var(--token-color-border-primary);
+  min-height: 2.25rem;
+  padding: $spacing-xxs $spacing-xs;
+}
+
+.auth-form .ember-power-select-trigger:hover {
+  border-color: var(--token-color-border-strong);
+}
+
 @media (prefers-color-scheme: dark) {
   /* Native form controls (select popups, scrollbars) follow the dark scheme */
   :root {

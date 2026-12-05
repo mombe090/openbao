@@ -178,6 +178,10 @@ export default Component.extend(DEFAULTS, {
   hasMethodsWithPath: computed('methodsToShow', function () {
     return this.methodsToShow.some((m) => m.path);
   }),
+  selectedAuthMethod: computed('authMethods', 'selectedAuth', function () {
+    const methods = this.authMethods || [];
+    return methods.find((m) => m.type === this.selectedAuth) || methods[0];
+  }),
   methodsToShow: computed('methods', function () {
     const methods = this.methods || [];
     const shownMethods = methods.filter((m) =>
@@ -268,6 +272,9 @@ export default Component.extend(DEFAULTS, {
   }),
 
   actions: {
+    selectAuthMethod(method) {
+      this.set('selectedAuth', method.type);
+    },
     doSubmit(passedData, event, token) {
       if (event) {
         event.preventDefault();

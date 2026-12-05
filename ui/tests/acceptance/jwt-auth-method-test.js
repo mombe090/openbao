@@ -5,7 +5,8 @@
 
 import { module, test } from 'qunit';
 import { setupApplicationTest } from 'ember-qunit';
-import { click, visit, fillIn } from '@ember/test-helpers';
+import { click, visit } from '@ember/test-helpers';
+import { selectChoose } from 'ember-power-select/test-support';
 import { setupMirage } from 'ember-cli-mirage/test-support';
 import sinon from 'sinon';
 import { Response } from 'miragejs';
@@ -42,7 +43,7 @@ module('Acceptance | jwt auth method', function (hooks) {
       req.passthrough();
     });
     await visit('/vault/auth');
-    await fillIn('[data-test-select="auth-method"]', 'jwt');
+    await selectChoose('[data-test-select="auth-method"]', 'jwt');
     assert.dom('[data-test-role]').exists({ count: 1 }, 'Role input exists');
     assert.dom('[data-test-jwt]').exists({ count: 1 }, 'JWT input exists');
     await fillIn('[data-test-jwt]', 'my-test-jwt-token');
@@ -60,7 +61,7 @@ module('Acceptance | jwt auth method', function (hooks) {
       req.passthrough();
     });
     await visit('/vault/auth');
-    await fillIn('[data-test-select="auth-method"]', 'jwt');
+    await selectChoose('[data-test-select="auth-method"]', 'jwt');
     assert.dom('[data-test-role]').exists({ count: 1 }, 'Role input exists');
     assert.dom('[data-test-jwt]').exists({ count: 1 }, 'JWT input exists');
     await fillIn('[data-test-role]', 'some-role');

@@ -5,7 +5,8 @@
 
 import { module, test } from 'qunit';
 import { setupApplicationTest } from 'ember-qunit';
-import { click, fillIn, find, waitUntil } from '@ember/test-helpers';
+import { click, find, waitUntil } from '@ember/test-helpers';
+import { selectChoose } from 'ember-power-select/test-support';
 import authPage from 'vault/tests/pages/auth';
 import { setupMirage } from 'ember-cli-mirage/test-support';
 import { fakeWindow, buildMessage } from '../helpers/oidc-window-stub';
@@ -43,7 +44,7 @@ module('Acceptance | oidc auth method', function (hooks) {
     authPage.logout();
     // select from dropdown or click auth path tab
     await waitUntil(() => find('[data-test-select="auth-method"]'));
-    await fillIn('[data-test-select="auth-method"]', 'oidc');
+    await selectChoose('[data-test-select="auth-method"]', 'oidc');
     later(() => {
       window.postMessage(buildMessage().data, window.origin);
       cancelTimers();
@@ -91,7 +92,7 @@ module('Acceptance | oidc auth method', function (hooks) {
     authPage.logout();
     // select from dropdown or click auth path tab
     await waitUntil(() => find('[data-test-select="auth-method"]'));
-    await fillIn('[data-test-select="auth-method"]', 'oidc');
+    await selectChoose('[data-test-select="auth-method"]', 'oidc');
     later(() => {
       window.postMessage(buildMessage().data, window.origin);
       cancelTimers();
@@ -101,7 +102,7 @@ module('Acceptance | oidc auth method', function (hooks) {
     await click('[data-test-user-menu-trigger]');
     await click('#logout');
     assert
-      .dom('[data-test-select="auth-method"]')
-      .hasValue('oidc', 'Previous auth method selected on logout');
+      .dom('[data-test-select="auth-method"] .ember-power-select-selected-item')
+      .hasText('OIDC', 'Previous auth method selected on logout');
   });
 });
