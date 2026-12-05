@@ -23,16 +23,154 @@
 // We took the font we wanted and moved it into the ui/fonts folder
 @include font-face('text-security-square');
 
+/* Catppuccin flavors (https://catppuccin.com/palette/) — Latte in light mode, Mocha in dark mode */
+
 :root {
-  /* Catppuccin Mocha flavor (https://catppuccin.com/palette/) */
+  /* Catppuccin Latte (light) */
 
   /* Sidebar Foreground Colors */
-  --token-side-nav-color-foreground-primary: #cdd6f4; /* Primary text color — Mocha Text */
-  --token-side-nav-color-foreground-strong: #b4befe; /* Strong foreground (e.g., active items) — Mocha Lavender */
-  --token-side-nav-color-foreground-faint: #a6adc8; /* Faint foreground (e.g., secondary text) — Mocha Subtext 0 */
+  --token-side-nav-color-foreground-primary: #4c4f69; /* Primary text color — Latte Text */
+  --token-side-nav-color-foreground-strong: #7287fd; /* Strong foreground (e.g., active items) — Latte Lavender */
+  --token-side-nav-color-foreground-faint: #6c6f85; /* Faint foreground (e.g., secondary text) — Latte Subtext 0 */
 
   /* Sidebar Background and Interactive Colors */
-  --token-side-nav-color-surface-primary: #1e1e2e; /* Sidebar primary background — Mocha Base */
-  --token-side-nav-color-surface-interactive-hover: #45475a; /* Hover state — Mocha Surface 1 */
-  --token-side-nav-color-surface-interactive-active: #313244; /* Active state — Mocha Surface 0 */
+  --token-side-nav-color-surface-primary: #e6e9ef; /* Sidebar primary background — Latte Mantle */
+  --token-side-nav-color-surface-interactive-hover: #ccd0da; /* Hover state — Latte Surface 0 */
+  --token-side-nav-color-surface-interactive-active: #bcc0cc; /* Active state — Latte Surface 1 */
+
+  /* Main Content Foreground Colors */
+  --token-color-foreground-primary: #4c4f69; /* Latte Text */
+  --token-color-foreground-strong: #dc8a78; /* Latte Rosewater (headings, labels) */
+  --token-color-foreground-faint: #6c6f85; /* Latte Subtext 0 */
+  --token-color-foreground-high-contrast: #4c4f69; /* Latte Text */
+  --token-color-foreground-disabled: #9ca0b0; /* Latte Overlay 0 */
+  --token-color-foreground-action: #1e66f5; /* Latte Blue */
+  --token-color-foreground-action-hover: #7287fd; /* Latte Lavender */
+  --token-color-foreground-action-active: #209fb5; /* Latte Sapphire */
+  --token-color-foreground-highlight: #8839ef; /* Latte Mauve */
+  --token-color-foreground-highlight-on-surface: #8839ef; /* Latte Mauve */
+  --token-color-foreground-highlight-high-contrast: #8839ef; /* Latte Mauve */
+  --token-color-foreground-success: #40a02b; /* Latte Green */
+  --token-color-foreground-success-on-surface: #40a02b; /* Latte Green */
+  --token-color-foreground-success-high-contrast: #40a02b; /* Latte Green */
+  --token-color-foreground-warning: #df8e1d; /* Latte Yellow */
+  --token-color-foreground-warning-on-surface: #df8e1d; /* Latte Yellow */
+  --token-color-foreground-warning-high-contrast: #a07d02; /* Latte Yellow 700 */
+  --token-color-foreground-critical: #d20f39; /* Latte Red */
+  --token-color-foreground-critical-on-surface: #d20f39; /* Latte Red */
+  --token-color-foreground-critical-high-contrast: #d20f39; /* Latte Red */
+
+  /* Main Content Background Colors */
+  --token-color-page-primary: #eff1f5; /* Latte Base */
+  --token-color-page-faint: #e6e9ef; /* Latte Mantle */
+  --token-color-surface-primary: #eff1f5; /* Latte Base */
+  --token-color-surface-faint: #e6e9ef; /* Latte Mantle */
+  --token-color-surface-strong: #ccd0da; /* Latte Surface 0 */
+  --token-color-surface-interactive: #eff1f5; /* Latte Base */
+  --token-color-surface-interactive-hover: #ccd0da; /* Latte Surface 0 */
+  --token-color-surface-interactive-active: #bcc0cc; /* Latte Surface 1 */
+  --token-color-surface-interactive-disabled: #e6e9ef; /* Latte Mantle */
+  --token-color-surface-action: #e6e9ef; /* Latte Mantle */
+  --token-color-surface-highlight: #ccd0da; /* Latte Surface 0 */
+  --token-color-surface-success: #e6e9ef; /* Latte Mantle */
+  --token-color-surface-warning: #e6e9ef; /* Latte Mantle */
+  --token-color-surface-critical: #e6e9ef; /* Latte Mantle */
+
+  /* Borders */
+  --token-color-border-primary: #6c6f854d; /* Latte Subtext 0 @ 30% */
+  --token-color-border-faint: #6c6f8533; /* Latte Subtext 0 @ 20% */
+  --token-color-border-strong: #5c5f7766; /* Latte Subtext 1 @ 40% */
+  --token-color-border-success: #40a02b33; /* Latte Green @ 20% */
+  --token-color-border-warning: #df8e1d33; /* Latte Yellow @ 20% */
+  --token-color-border-critical: #d20f3933; /* Latte Red @ 20% */
+
+  /* Neutral Palette */
+  --token-color-palette-neutral-0: #dce0e8; /* Latte Crust */
+  --token-color-palette-neutral-50: #e6e9ef; /* Latte Mantle */
+  --token-color-palette-neutral-100: #eff1f5; /* Latte Base */
+  --token-color-palette-neutral-200: #ccd0da; /* Latte Surface 0 */
+  --token-color-palette-neutral-300: #bcc0cc; /* Latte Surface 1 */
+  --token-color-palette-neutral-400: #acb0be; /* Latte Surface 2 */
+  --token-color-palette-neutral-500: #9ca0b0; /* Latte Overlay 0 */
+  --token-color-palette-neutral-600: #8c8fa1; /* Latte Overlay 1 */
+  --token-color-palette-neutral-700: #7c7f93; /* Latte Overlay 2 */
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Catppuccin Mocha (dark) */
+
+    /* Sidebar Foreground Colors */
+    --token-side-nav-color-foreground-primary: #cdd6f4; /* Primary text color — Mocha Text */
+    --token-side-nav-color-foreground-strong: #b4befe; /* Strong foreground (e.g., active items) — Mocha Lavender */
+    --token-side-nav-color-foreground-faint: #a6adc8; /* Faint foreground (e.g., secondary text) — Mocha Subtext 0 */
+
+    /* Sidebar Background and Interactive Colors */
+    --token-side-nav-color-surface-primary: #1e1e2e; /* Sidebar primary background — Mocha Base */
+    --token-side-nav-color-surface-interactive-hover: #45475a; /* Hover state — Mocha Surface 1 */
+    --token-side-nav-color-surface-interactive-active: #313244; /* Active state — Mocha Surface 0 */
+
+    /* Main Content Foreground Colors */
+    --token-color-foreground-primary: #cdd6f4; /* Mocha Text */
+    --token-color-foreground-strong: #f5e0dc; /* Mocha Rosewater (headings, labels) */
+    --token-color-foreground-faint: #a6adc8; /* Mocha Subtext 0 */
+    --token-color-foreground-high-contrast: #f5e0dc; /* Mocha Rosewater */
+    --token-color-foreground-disabled: #6c7086; /* Mocha Overlay 0 */
+    --token-color-foreground-action: #89b4fa; /* Mocha Blue */
+    --token-color-foreground-action-hover: #74c7ec; /* Mocha Sapphire */
+    --token-color-foreground-action-active: #89b4fa; /* Mocha Blue */
+    --token-color-foreground-highlight: #cba6f7; /* Mocha Mauve */
+    --token-color-foreground-highlight-on-surface: #cba6f7; /* Mocha Mauve */
+    --token-color-foreground-highlight-high-contrast: #cba6f7; /* Mocha Mauve */
+    --token-color-foreground-success: #a6e3a1; /* Mocha Green */
+    --token-color-foreground-success-on-surface: #a6e3a1; /* Mocha Green */
+    --token-color-foreground-success-high-contrast: #a6e3a1; /* Mocha Green */
+    --token-color-foreground-warning: #fab387; /* Mocha Peach */
+    --token-color-foreground-warning-on-surface: #fab387; /* Mocha Peach */
+    --token-color-foreground-warning-high-contrast: #f9e2af; /* Mocha Yellow */
+    --token-color-foreground-critical: #f38ba8; /* Mocha Red */
+    --token-color-foreground-critical-on-surface: #f38ba8; /* Mocha Red */
+    --token-color-foreground-critical-high-contrast: #eba0ac; /* Mocha Maroon */
+
+    /* Main Content Background Colors */
+    --token-color-page-primary: #1e1e2e; /* Mocha Base */
+    --token-color-page-faint: #181825; /* Mocha Mantle */
+    --token-color-surface-primary: #1e1e2e; /* Mocha Base */
+    --token-color-surface-faint: #181825; /* Mocha Mantle */
+    --token-color-surface-strong: #313244; /* Mocha Surface 0 */
+    --token-color-surface-interactive: #313244; /* Mocha Surface 0 */
+    --token-color-surface-interactive-hover: #45475a; /* Mocha Surface 1 */
+    --token-color-surface-interactive-active: #313244; /* Mocha Surface 0 */
+    --token-color-surface-interactive-disabled: #181825; /* Mocha Mantle */
+    --token-color-surface-action: #313244; /* Mocha Surface 0 */
+    --token-color-surface-highlight: #45475a; /* Mocha Surface 1 */
+    --token-color-surface-success: #313244; /* Mocha Surface 0 */
+    --token-color-surface-warning: #313244; /* Mocha Surface 0 */
+    --token-color-surface-critical: #313244; /* Mocha Surface 0 */
+
+    /* Borders */
+    --token-color-border-primary: #9399b24d; /* Mocha Overlay 2 @ 30% */
+    --token-color-border-faint: #9399b233; /* Mocha Overlay 2 @ 20% */
+    --token-color-border-strong: #a6adc866; /* Mocha Subtext 0 @ 40% */
+    --token-color-border-success: #a6e3a14d; /* Mocha Green @ 30% */
+    --token-color-border-warning: #f9e2af4d; /* Mocha Yellow @ 30% */
+    --token-color-border-critical: #f38ba84d; /* Mocha Red @ 30% */
+
+    /* Neutral Palette */
+    --token-color-palette-neutral-0: #11111b; /* Mocha Crust */
+    --token-color-palette-neutral-50: #181825; /* Mocha Mantle */
+    --token-color-palette-neutral-100: #1e1e2e; /* Mocha Base */
+    --token-color-palette-neutral-200: #313244; /* Mocha Surface 0 */
+    --token-color-palette-neutral-300: #45475a; /* Mocha Surface 1 */
+    --token-color-palette-neutral-400: #585b70; /* Mocha Surface 2 */
+    --token-color-palette-neutral-500: #6c7086; /* Mocha Overlay 0 */
+    --token-color-palette-neutral-600: #7f849c; /* Mocha Overlay 1 */
+    --token-color-palette-neutral-700: #9399b2; /* Mocha Overlay 2 */
+  }
+}
+
+body {
+  background-color: var(--token-color-page-primary);
+}
+
+@import './components/catppuccin-dark';

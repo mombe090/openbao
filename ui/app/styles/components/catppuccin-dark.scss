@@ -1,0 +1,206 @@
+/**
+ * Copyright (c) 2026 OpenBao a Series of LF Projects, LLC
+ * SPDX-License-Identifier: MPL-2.0
+ *
+ * Dark-mode (Catppuccin Mocha) overrides for OpenBao UI styles that hardcode
+ * light-mode colors. Light mode is covered by Catppuccin Latte token values in
+ * app.scss. The generic HDS tokens are already themed there; this file handles
+ * the rest.
+ */
+
+/* Catppuccin Latte is the light flavor: retarget the hardcoded light styles too */
+html {
+  background-color: var(--token-color-page-primary);
+}
+
+body,
+a:hover,
+pre,
+strong,
+table th {
+  color: var(--token-color-foreground-primary);
+}
+
+.title,
+.subtitle,
+.title > a {
+  color: var(--token-color-foreground-strong);
+}
+
+.box,
+.has-background-white-bis {
+  background-color: var(--token-color-surface-primary);
+}
+
+.box {
+  color: var(--token-color-foreground-primary);
+}
+
+@media (prefers-color-scheme: dark) {
+  /* Text on surfaces */
+  .input,
+  .textarea,
+  .select select,
+  .ember-basic-dropdown-trigger {
+    color: var(--token-color-foreground-primary);
+  }
+
+  .input::placeholder,
+  .textarea::placeholder,
+  .has-text-grey-light {
+    color: var(--token-color-foreground-faint);
+  }
+
+  /* Input-like surfaces */
+  .input,
+  .textarea,
+  .select select,
+  .ember-basic-dropdown-trigger {
+    background-color: var(--token-color-surface-faint);
+    border-color: var(--token-color-border-primary);
+  }
+
+  .input:hover,
+  .textarea:hover,
+  .select select:hover,
+  .ember-basic-dropdown-trigger:hover {
+    border-color: var(--token-color-border-strong);
+  }
+
+  .input:focus,
+  .textarea:focus,
+  .select select:focus {
+    border-color: var(--token-color-border-highlight);
+  }
+
+  /* Cards and list rows */
+  .box {
+    box-shadow: 0 0 0 1px var(--token-color-border-primary);
+  }
+
+  a.list-item-row:hover,
+  .linked-block.list-item-row:hover,
+  a.list-item-row:focus,
+  .linked-block.list-item-row:focus,
+  a.list-item-row:active,
+  .linked-block.list-item-row:active {
+    box-shadow:
+      0 2px 0 -1px var(--token-color-border-strong),
+      0 -2px 0 -1px var(--token-color-border-strong),
+      0 0 0 1px var(--token-color-border-primary);
+  }
+
+  /* Toolbar strip */
+  .toolbar {
+    background-color: var(--token-color-page-faint);
+  }
+
+  .toolbar-actions {
+    background-color: var(--token-color-page-faint);
+  }
+
+  .toolbar input {
+    background-color: var(--token-color-surface-faint);
+  }
+
+  /* Tags */
+  .tag:not(.is-primary):not(.is-info) {
+    background-color: var(--token-color-surface-strong);
+    color: var(--token-color-foreground-primary);
+  }
+
+  /* Menus and modals */
+  .popup-menu-content,
+  .modal-component .modal-card {
+    background-color: var(--token-color-surface-primary);
+    color: var(--token-color-foreground-primary);
+  }
+
+  .confirm-message,
+  .modal-card-title {
+    color: var(--token-color-foreground-primary);
+  }
+
+  /* Messages (info banners) */
+  .message.is-info .message-body {
+    background-color: var(--token-color-surface-primary);
+    color: var(--token-color-foreground-primary);
+  }
+
+  /* Tables */
+  .table thead th,
+  table thead th {
+    color: var(--token-color-foreground-strong);
+  }
+
+  .table tbody td,
+  table tbody td {
+    color: var(--token-color-foreground-primary);
+  }
+
+  /* Toolbar links */
+  .toolbar-link {
+    color: var(--token-color-foreground-primary);
+
+    &:hover:not(.disabled) {
+      background-color: var(--token-color-surface-interactive-hover);
+      color: var(--token-color-foreground-action);
+    }
+  }
+
+  /* Flash / banner messages */
+  .message {
+    &.is-danger {
+      background: var(--token-color-surface-strong);
+      border-color: var(--token-color-border-critical);
+
+      .message-body,
+      .message-icon,
+      .message-title {
+        color: var(--token-color-foreground-critical);
+      }
+    }
+
+    &.is-highlight {
+      background: var(--token-color-surface-strong);
+      border-color: var(--token-color-border-warning);
+
+      .message-body {
+        color: var(--token-color-foreground-primary);
+      }
+
+      .message-icon {
+        color: var(--token-color-foreground-warning);
+      }
+
+      .message-title {
+        color: var(--token-color-foreground-warning);
+      }
+    }
+
+    &.is-info {
+      background: var(--token-color-surface-strong);
+      border-color: #89b4fa4d; /* Mocha Blue @ 30% */
+
+      .message-body {
+        color: var(--token-color-foreground-primary);
+      }
+
+      .message-icon,
+      .message-title {
+        color: var(--token-color-foreground-action);
+      }
+    }
+
+    &.is-success {
+      background: var(--token-color-surface-strong);
+      border-color: var(--token-color-border-success);
+
+      .message-body,
+      .message-icon,
+      .message-title {
+        color: var(--token-color-foreground-success);
+      }
+    }
+  }
+}
