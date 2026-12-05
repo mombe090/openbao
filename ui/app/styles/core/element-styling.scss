@@ -74,7 +74,7 @@ object {
 }
 
 html {
-  background-color: $white;
+  background-color: var(--token-color-page-primary);
   font-size: 14px;
   -moz-osx-font-smoothing: grayscale;
   -webkit-font-smoothing: antialiased;

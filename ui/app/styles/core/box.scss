@@ -4,7 +4,7 @@
  */
 
 .box {
-  background-color: $white;
+  background-color: var(--token-color-surface-primary);
   border-radius: 0;
   box-shadow: 0 0 0 1px rgba($grey-dark, 0.3);
   color: $ui-gray-900;

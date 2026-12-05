@@ -4,7 +4,7 @@
  */
 
 .autocomplete-input {
-  background: $white !important;
+  background: var(--token-color-surface-faint) !important;
   border: 1px solid $grey-light;
   box-sizing: border-box;
   border-radius: 3px;

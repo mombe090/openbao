@@ -52,7 +52,7 @@
 }
 
 .b-checkbox label::before {
-  background-color: $white;
+  background-color: var(--token-color-surface-primary);
   border-radius: 3px;
   border: 1px solid $ui-gray-300;
   content: '';

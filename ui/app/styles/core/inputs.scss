@@ -28,7 +28,7 @@
   &.is-active,
   &:focus-visible {
     outline: none;
-    background-color: $white;
+    background-color: var(--token-color-page-faint);
     border-color: $blue-500 !important;
     box-shadow: 0 0 0 0.125em rgba(21, 99, 255, 0.25);
   }

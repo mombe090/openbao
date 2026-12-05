@@ -43,7 +43,7 @@
   z-index: -1;
 
   &::after {
-    background: $white;
+    background: var(--token-color-surface-strong);
     bottom: $spacing-xxs;
     content: '';
     left: $spacing-xxs + $spacing-l;
@@ -62,7 +62,7 @@
 }
 
 div > .ember-power-select-options {
-  background: $white;
+  background: var(--token-color-surface-strong);
   border: $base-border;
   box-shadow: $box-shadow-middle;
   margin: -4px $spacing-xs 0;
@@ -76,8 +76,8 @@ div > .ember-power-select-options {
   }
 
   .ember-power-select-option[aria-current='true'] {
-    background-color: $ui-gray-050;
-    color: $ui-gray-900;
+    background-color: var(--token-color-surface-interactive-hover);
+    color: var(--token-color-foreground-primary);
   }
 
   .ember-power-select-option--no-matches-message {

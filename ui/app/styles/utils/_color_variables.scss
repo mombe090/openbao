@@ -4,17 +4,19 @@
  */
 
 // UI Gray
-$ui-gray-010: #fbfbfc;
-$ui-gray-050: #f7f8fa;
-$ui-gray-100: #ebeef2;
-$ui-gray-200: #dce0e6;
-$ui-gray-300: #bac1cc;
+// Theme-aware values flip surfaces and text automatically in dark mode.
+// Values used inside Sass color functions or rgba() must stay literal.
+$ui-gray-010: var(--token-color-page-faint);
+$ui-gray-050: var(--token-color-page-faint);
+$ui-gray-100: var(--token-color-surface-strong);
+$ui-gray-200: var(--token-color-palette-neutral-200);
+$ui-gray-300: var(--token-color-palette-neutral-300);
 $ui-gray-400: #8e96a3;
-$ui-gray-500: #6f7682;
+$ui-gray-500: var(--token-color-foreground-faint);
 $ui-gray-600: #626873;
 $ui-gray-700: #525761;
-$ui-gray-800: #373a42;
-$ui-gray-900: #1f2124;
+$ui-gray-800: var(--token-color-foreground-primary);
+$ui-gray-900: var(--token-color-foreground-primary);
 $grey-lightest: $ui-gray-050;
 $grey-light: $ui-gray-300;
 $grey: $ui-gray-500;

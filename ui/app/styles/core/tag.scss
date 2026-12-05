@@ -44,8 +44,8 @@
   }
 
   &.is-light {
-    background-color: whitesmoke;
-    color: rgba(0, 0, 0, 0.7);
+    background-color: var(--token-color-surface-strong);
+    color: var(--token-color-foreground-primary);
   }
 
   &.is-outlined {

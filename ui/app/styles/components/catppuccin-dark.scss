@@ -9,6 +9,10 @@
  */
 
 /* Catppuccin Latte is the light flavor: retarget the hardcoded light styles too */
+:root {
+  color-scheme: light;
+}
+
 html {
   background-color: var(--token-color-page-primary);
 }
@@ -36,7 +40,29 @@ table th {
   color: var(--token-color-foreground-primary);
 }
 
+/* Placeholder text needs to stay readable in both flavors */
+.input::placeholder,
+.textarea::placeholder,
+.has-text-grey-light {
+  color: var(--token-color-foreground-faint) !important;
+}
+
+/* The CLI console panel: themed like a terminal in both flavors */
+.console-ui-panel {
+  background: var(--token-color-page-faint);
+  border-top: 1px solid var(--token-color-border-primary);
+
+  .has-text-grey {
+    color: var(--token-color-foreground-faint) !important;
+  }
+}
+
 @media (prefers-color-scheme: dark) {
+  /* Native form controls (select popups, scrollbars) follow the dark scheme */
+  :root {
+    color-scheme: dark;
+  }
+
   /* Text on surfaces */
   .input,
   .textarea,
@@ -45,10 +71,20 @@ table th {
     color: var(--token-color-foreground-primary);
   }
 
-  .input::placeholder,
-  .textarea::placeholder,
-  .has-text-grey-light {
+  .has-text-grey {
+    color: var(--token-color-foreground-faint) !important;
+  }
+
+  .visual-diff pre {
+    color: var(--token-color-foreground-primary);
+  }
+
+  .info-table-row .icon-false {
     color: var(--token-color-foreground-faint);
+  }
+
+  .has-text-black {
+    color: var(--token-color-foreground-primary) !important;
   }
 
   /* Input-like surfaces */

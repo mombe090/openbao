@@ -43,7 +43,7 @@
   &:active,
   &.is-active,
   &:focus {
-    border-color: color.adjust($grey-light, $lightness: -10%, $space: hsl);
+    border-color: var(--token-color-border-strong);
     box-shadow: $button-box-shadow-standard;
     color: color.adjust($grey-dark, $lightness: -10%, $space: hsl);
   }
@@ -53,7 +53,7 @@
   }
 
   &:disabled {
-    background-color: $white;
+    background-color: var(--token-color-surface-faint);
     border-color: $ui-gray-050;
     box-shadow: none;
     cursor: not-allowed;
@@ -287,7 +287,7 @@
 }
 
 .button.next-feature-step {
-  background: $white;
+  background: var(--token-color-surface-primary);
   border: 1px solid $grey-light;
   border-radius: $radius;
   box-shadow: none;

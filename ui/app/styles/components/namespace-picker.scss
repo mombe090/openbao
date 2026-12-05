@@ -5,7 +5,7 @@
 
 .namespace-picker {
   position: relative;
-  color: var(--token-color-palette-neutral-300);
+  color: var(--token-color-foreground-primary);
   display: flex;
   padding: $spacing-xxs $spacing-xs;
   width: 100%;
@@ -33,7 +33,7 @@
   box-shadow: $box-shadow, $box-shadow-high;
 
   &.ember-basic-dropdown-content {
-    background: $white;
+    background: var(--token-color-surface-primary);
   }
 }
 
@@ -90,7 +90,7 @@
   transition: transform ease-in-out 250ms;
   will-change: transform;
   transform: translateX(0);
-  background: $white;
+  background: var(--token-color-surface-primary);
   position: absolute;
   top: 0;
   left: 0;

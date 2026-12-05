@@ -15,7 +15,7 @@
   position: relative;
 
   &::after {
-    background: linear-gradient(to right, $ui-gray-010, rgba($ui-gray-010, 0));
+    background: linear-gradient(to right, var(--token-color-page-faint), transparent);
     bottom: 0;
     content: '';
     position: absolute;

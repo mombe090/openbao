@@ -47,14 +47,14 @@ $dark-gray: #535f73;
 
   > button {
     &.is-month-list {
-      background-color: $white;
-      color: black;
+      background-color: var(--token-color-surface-faint);
+      color: var(--token-color-foreground-primary);
       text-align: center;
       border: $light-border;
       border-radius: $radius;
     }
     &.is-current-month {
-      border: 1px solid $ui-gray-900;
+      border: 1px solid var(--token-color-border-strong);
     }
     &:hover {
       background-color: color.adjust($dark-gray, $lightness: 30%, $space: hsl);

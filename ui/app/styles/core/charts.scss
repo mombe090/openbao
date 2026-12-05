@@ -71,8 +71,8 @@
       &:hover,
       &:focus {
         background-color: transparent;
-        background-color: color.adjust($ui-gray-050, $lightness: -5%, $space: hsl);
-        border-color: color.adjust($ui-gray-300, $lightness: -5%, $space: hsl);
+        background-color: var(--token-color-surface-interactive-hover);
+        border-color: var(--token-color-border-strong);
       }
     }
   }

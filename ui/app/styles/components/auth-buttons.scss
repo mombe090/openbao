@@ -6,7 +6,7 @@
 .auth-button-tile {
   height: 31px;
   width: 31px;
-  background: $white;
+  background: var(--token-color-surface-primary);
   border-radius: 1px;
   box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.4);
 }

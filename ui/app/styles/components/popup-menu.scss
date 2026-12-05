@@ -52,7 +52,7 @@
   .ember-power-select-option,
   .ember-power-select-option[aria-current='true'],
   a {
-    background-color: $white;
+    background-color: var(--token-color-surface-primary);
     color: $grey-darkest;
 
     &:hover {

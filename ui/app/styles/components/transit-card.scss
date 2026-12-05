@@ -14,7 +14,7 @@
 
 .transit-card {
   border-radius: $radius;
-  box-shadow: 0 0 0 1px rgba($grey-light, 0.4);
+  box-shadow: 0 0 0 1px var(--token-color-border-primary);
   display: grid;
   grid-template-columns: 0.45fr 2fr;
   padding: $spacing-m;
@@ -40,7 +40,7 @@
     box-shadow:
       0 0 0 1px $blue-500,
       $box-shadow-middle;
-    background: $blue-010;
+    background: var(--token-color-surface-strong);
 
     .title {
       color: initial;
